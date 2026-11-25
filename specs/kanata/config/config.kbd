@@ -126,7 +126,7 @@
   spc
   lsft rsft
   lctl @base
-  lmet rmet
+  @lock rmet
   lalt ralt
   left down up right
   mlft mrgt mmid
