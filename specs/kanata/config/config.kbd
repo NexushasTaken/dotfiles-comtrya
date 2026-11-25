@@ -51,7 +51,7 @@
   arrows (tap-hold-release 200 $hold-time bspc (layer-while-held arrows))
   wheels (tap-hold-release 0 $hold-time ret (layer-while-held wheels))
 
-  lock   (tap-hold 0 1000 XX (layer-switch lock))
+  lock   (tap-dance 300 (XX XX XX XX (layer-switch lock)))
   unlock (tap-dance 300 (XX XX XX XX (layer-switch base)))
   default (tap-dance 300 (XX XX XX XX (layer-switch default)))
   base    (tap-dance 300 (XX XX XX XX (layer-switch base)))
