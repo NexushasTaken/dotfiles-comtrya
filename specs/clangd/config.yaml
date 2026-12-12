@@ -19,5 +19,23 @@ CompileFlags:
       -Wno-shorten-64-to-32, -Wno-double-promotion, -Wno-implicit-int-float-conversion,
       -Wno-zero-as-null-pointer-constant, -Wno-exit-time-destructors, -Wno-global-constructors,
       -Wno-missing-variable-declarations,
-      -std=c++23
     ]
+---
+
+If:
+  PathMatch: .*\.c
+CompileFlags:
+  Add: [
+      -std=c99
+  ]
+
+---
+
+If:
+  PathMatch: .*\.(cpp|cc|cxx|hpp|hh|hxx)
+CompileFlags:
+  Add: [
+      -std=c++23
+  ]
+
+---
