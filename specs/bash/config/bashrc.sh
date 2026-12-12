@@ -19,7 +19,7 @@ if [[ -n "$ANDROID_HOME" && -d "$ANDROID_HOME" ]]; then
   alias sdkmanager="sdkmanager --sdk_root=$ANDROID_HOME"
 fi
 
-exaflags="--classify --extended --color-scale --icons --group-directories-first --group --sort=type"
+exaflags="--classify --color-scale --icons --group-directories-first --group --sort=type"
 alias e="exa $exaflags"
 alias ea="exa $exaflags --all"
 alias el="exa $exaflags --long"
