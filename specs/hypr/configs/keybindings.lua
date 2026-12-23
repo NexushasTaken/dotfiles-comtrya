@@ -19,11 +19,8 @@ hl.bind(mainMod .. " + R", hl.dsp.exec_cmd(xargs("tofi-run")))
 hl.bind(mainMod .. " + SHIFT + R", hl.dsp.exec_cmd("tofi-drun --drun-launch=true"))
 hl.bind(mainMod .. " + V", hl.dsp.exec_cmd(Programs.clipboard))
 
-hl.bind("Print", hl.dsp.exec_cmd("hyprshot -m output"))
-hl.bind("SHIFT + Print", hl.dsp.exec_cmd("hyprshot -m region"))
-
-hl.bind("CTRL + Print", hl.dsp.exec_cmd("hyprshot --clipboard -m output"))
-hl.bind("CTRL + SHIFT + Print", hl.dsp.exec_cmd("hyprshot --clipboard -m region"))
+hl.bind("Print", hl.dsp.exec_cmd("noctalia msg screenshot-fullscreen"))
+hl.bind("SHIFT + Print", hl.dsp.exec_cmd("noctalia msg screenshot-region"))
 
 hl.bind(mainMod .. " + I", hl.dsp.exec_cmd("hyprpicker -a"))
 hl.bind(mainMod .. " + SHIFT + I", hl.dsp.exec_cmd("hyprpicker -af rgb"))

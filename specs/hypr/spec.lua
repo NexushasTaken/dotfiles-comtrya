@@ -4,7 +4,6 @@ return {
 	requires({
 		"hyprpicker",
 		"awww",
-		"hyprshot",
 		"cliphist",
 		["network-manager-applet"] = {
 			why = "Network Manager systray",
