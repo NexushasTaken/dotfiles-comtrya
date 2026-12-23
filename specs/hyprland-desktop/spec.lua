@@ -1,3 +1,3 @@
 return spec({
-	depends("uwsm", "waybar", "hypr", "dunst", "rofi", "tofi"),
+	depends("uwsm", "hypr", "dunst", "rofi", "tofi"),
 })
