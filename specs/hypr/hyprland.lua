@@ -29,7 +29,7 @@ hl.monitor({
 -- Set programs that you use
 Programs = {
   terminal    = "foot",
-  fileManager = "caja",
+  fileManager = "luciole",
   clipboard = "cliphist list | rofi -dmenu -display-columns 2 | cliphist decode | wl-copy",
 }
 

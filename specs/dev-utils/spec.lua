@@ -6,7 +6,6 @@ return spec({
 		"fzf",
 		"wget",
 		"xdg-user-dirs",
-		"caja",
 		"devhelp",
 		"rsync",
 		"tldr",
