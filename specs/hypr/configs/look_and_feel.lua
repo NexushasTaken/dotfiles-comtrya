@@ -4,11 +4,14 @@
 
 -- For plugin.hy3, see 6ed50edd commit
 
+local gaps = 4
+local roundness = 12
+
 -- Refer to https://wiki.hypr.land/Configuring/Basics/Variables/
 hl.config({
   general = {
-    gaps_in          = 0,
-    gaps_out         = 0,
+    gaps_in          = math.floor(gaps / 2),
+    gaps_out         = gaps,
 
     border_size      = 1,
 
@@ -27,7 +30,7 @@ hl.config({
   },
 
   decoration = {
-    rounding         = 0,
+    rounding         = roundness - gaps,
     rounding_power   = 2,
 
     -- Change transparency of focused and unfocused windows
