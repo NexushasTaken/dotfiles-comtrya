@@ -22,8 +22,7 @@ hl.bind(mainMod .. " + V", hl.dsp.exec_cmd(Programs.clipboard))
 hl.bind("Print", hl.dsp.exec_cmd("noctalia msg screenshot-fullscreen"))
 hl.bind("SHIFT + Print", hl.dsp.exec_cmd("noctalia msg screenshot-region"))
 
-hl.bind(mainMod .. " + I", hl.dsp.exec_cmd("hyprpicker -a"))
-hl.bind(mainMod .. " + SHIFT + I", hl.dsp.exec_cmd("hyprpicker -af rgb"))
+hl.bind(mainMod .. " + I", hl.dsp.exec_cmd("noctalia msg color-pick"))
 
 for k, v in pairs({
   ["h"] = "left",
