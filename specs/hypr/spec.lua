@@ -2,8 +2,6 @@ return {
 	package("hyprland"),
 	file.link("~/.config/hypr"),
 	requires({
-		"hyprpicker",
-		"awww",
 		"cliphist",
 		["network-manager-applet"] = {
 			why = "Network Manager systray",
